@@ -68,7 +68,7 @@ npm test
 
 Run a specific test file:
 ```bash
-npx playwright test tests/api/cart.spec.ts
+npx playwright test tests/cartApiTest.spec.ts
 ```
 
 Run tests with a detailed terminal report:
