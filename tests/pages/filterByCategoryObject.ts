@@ -19,13 +19,13 @@ export class FilterByCategory{
         this.page=page;
         this.handtoolsCheckbox=page.getByRole('checkbox', {name: 'Hand Tools',});
         
-        this.hammerCheckbox=page.locator(       '[data-test="category-01M8EE1PP2ZJA613DX3Z887AR2"]'); 
-        this.handsawCheckbox=page.locator(      '[data-test="category-01M8EE1PP2ZJA613DX3Z887AR3"]');
-        this.wrenchCheckbox=page.locator(       '[data-test="category-01M8EE1PP2ZJA613DX3Z887AR4"]');
-        this.screwdriverCheckbox=page.locator(  '[data-test="category-01M8EE1PP2ZJA613DX3Z887AR5"]');
-        this.pliersCheckbox=page.locator(       '[data-test="category-01M8EE1PP2ZJA613DX3Z887AR6"]');
-        this.chiselsCheckbox=page.locator(      '[data-test="category-01M8EE1PP2ZJA613DX3Z887AR7"]');
-        this.measuresCheckbox=page.locator(     '[data-test="category-01M8EE1PP2ZJA613DX3Z887AR8"]');    
+        this.hammerCheckbox=page.getByRole('checkbox', {name: 'Hammer',});
+        this.handsawCheckbox=page.getByRole('checkbox', {name: 'Hand Saw',});
+        this.wrenchCheckbox=page.getByRole('checkbox', {name: 'Wrench',});
+        this.screwdriverCheckbox=page.getByRole('checkbox', {name: 'Screwdriver',});
+        this.pliersCheckbox=page.getByRole('checkbox', {name: 'Pliers',});
+        this.chiselsCheckbox=page.getByRole('checkbox', {name: 'Chisels',});
+        this.measuresCheckbox=page.getByRole('checkbox', {name: 'Measures',});   
                
         this.searchButton=page.locator('[data-test="search-submit"]');
         
