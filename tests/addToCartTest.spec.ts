@@ -5,12 +5,13 @@ test('C4  add to a cart', async ({ request }) => {
   const baseURL = 'https://api.practicesoftwaretesting.com';
 
   // Test data
-  const productId = '01M8J9MZQN86Z6FZ1K17QVVS9E';
+  const productId = '01M8K53HEKYPPBWX6Q99PAAXN1';
   const quantity = 2;
 
   let cartId: string | undefined;
 
   try {
+    
 
     // 1. Create a cart
     const createCartResponse = await request.post(
